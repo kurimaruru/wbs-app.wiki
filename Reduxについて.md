@@ -15,4 +15,4 @@
 
    どのコンポーネントからもStoreのStateを参照できるようにするための仕組み>
 * Redux toolkitについては以下の動画がかなりわかりやすいのでおすすめ
-　　　[Redux Toolkit](https://www.youtube.com/watch?v=KuRu5wOyY_c&t=1371s)
+<br> [Redux Toolkit](https://www.youtube.com/watch?v=KuRu5wOyY_c&t=1371s)
